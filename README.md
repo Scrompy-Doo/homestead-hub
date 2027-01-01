@@ -50,3 +50,4 @@ installs by itself while it is asleep. GitHub can take a few minutes to publish 
 | `update.js` | The update button |
 | `firestore.rules` | Who may read and write, to paste into Firebase |
 | `manifest.webmanifest`, `icon-*.png` | Home Screen icon |
+| `cody-mushroom*.webp` | Cody's mushroom character and badge |
