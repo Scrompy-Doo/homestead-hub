@@ -4,7 +4,7 @@
 <meta name="robots" content="noindex">
 <link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png">
 <meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Homestead"><meta name="theme-color" content="#0a3a5c">
-<script>/* change this with every update */ window.HUB_VERSION = '2026.12.31b';</script>
+<script>/* change this with every update */ window.HUB_VERSION = '2026.12.31c';</script>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700;800&family=Rokkitt:wght@600;700;800&display=swap">
 <style>
 /* One hue and chroma (--h, --c) from the color wheel tint everything; foliage and weather belong to the season. */
@@ -98,7 +98,7 @@ body:not([data-page=home]) #pet{height:74%;bottom:2%;left:61%}@media(max-width:6
 <g stroke="#e9e0d0" stroke-width="6" stroke-linecap="round"><path d="M0 358H540M700 362H1200M0 374H540M700 378H1200" fill="none"/><path id="posts" d=""/></g>
 <path d="M0 392Q240 366 520 392T1200 384V420H0Z" fill="var(--g3)"/>
 <g id="ground"></g></g></svg>
-<div class="sky"><div><h1 id="day">Our homestead</h1><p id="sub">Robin, Donn, Cody and Jessie</p></div><div id="clock"></div></div></header>
+<div class="sky"><div><h1 id="day">Our homestead</h1><p id="sub">Robin, Donn, Cody and Jessi</p></div><div id="clock"></div></div></header>
 <nav aria-label="Pages"><div><div id="tabs"><a href="#home" id="tab-home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11L12 4L21 11M6 9V20H18V9M10 20V14H14V20"/></svg>Home</a><a href="#calendar" id="tab-calendar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6H20V20H4ZM4 11H20M8 3V7M16 3V7"/></svg>Calendar</a><a href="#chores" id="tab-chores"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6L6 8L9 4M4 13L6 15L9 11M4 20L6 22L9 18M12 6H21M12 13H21M12 20H21"/></svg>Chores</a><a href="#shopping" id="tab-shopping"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4H6L8 16H18L21 8H7M9 20H9.1M17 20H17.1"/></svg>Shopping</a><a href="#house" id="tab-house"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21V3H17V21M3 21H21M13 12H13.1"/></svg>House</a><a href="#log" id="tab-log"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3H20V21H6ZM3 8H8M3 16H8M11 8H16M11 12H16"/></svg>Log</a><a href="#photos" id="tab-photos"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5H21V19H3ZM3 16L9 11L13 15L16 12L21 16M16 8.5H16.1"/></svg>Photos</a></div><div id="tools"><div id="who"></div><button id="sleepBtn">Sleep</button><button id="lookBtn" aria-label="Colors and season"><span class="wheelie"></span></button></div></div></nav>
 
 <style>
@@ -225,7 +225,7 @@ dialog form,#look{display:grid;gap:14px}#look:not([open]){display:none}label,fie
 <script>
 {
 const $=i=>document.getElementById(i),E=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
-const P=[['robin','Robin',28],['donn','Donn',255],['cody','Cody',150],['jessie','Jessie',315]].map(([id,n,h])=>({id,n,col:`oklch(.52 .14 ${h})`})),per=id=>P.find(p=>p.id===id);
+const P=[['robin','Robin',28],['donn','Donn',255],['cody','Cody',150],['jessie','Jessi',315]].map(([id,n,h])=>({id,n,col:`oklch(.52 .14 ${h})`})),per=id=>P.find(p=>p.id===id);
 /* each person's animal: head is the badge, body stands in the farm scene. To swap one, change its name in ANIMAL. */
 const ANIMAL={robin:'frog',donn:'elk',cody:'turtle',jessie:'cat'};
 const HEAD={
